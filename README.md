@@ -4,7 +4,7 @@ This tap distributes the [openEHR Rust project](https://github.com/openehr-rust/
 AQL, archetype and JSON tools and the HTTP server for Apple Silicon, Intel
 Macs, ARM64 Linux and x86-64 Linux.
 
-The formula is pending. Once published, install and test it with these commands.
+Install and test all four command-line tools (`openehr-aql`, `openehr-archetype`, `openehr-json`, and `openehr-server`):
 
 ```sh
 brew install openehr-rust/tap/openehr
