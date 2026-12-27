@@ -1,0 +1,23 @@
+name: Test
+on:
+  push:
+    branches: [main]
+    paths: [Formula/openehr.rb]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  install:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-latest, macos-15-intel, ubuntu-latest, ubuntu-24.04-arm]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: Homebrew/actions/setup-homebrew@8cb84bb24421587dec8b6428eaff69339e71b29c
+      - name: Install the published bottle and test all four commands
+        run: |
+          brew tap openehr-rust/tap
+          brew install --force-bottle openehr-rust/tap/openehr
+          brew test openehr-rust/tap/openehr
+          brew list --versions openehr
