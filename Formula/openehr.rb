@@ -12,31 +12,31 @@ class Openehr < Formula
   ]
 
   bottle do
-    root_url "https://github.com/openehr-rust/homebrew-tap/releases/download/openehr-0.20.1"
-    sha256 cellar: :any_skip_relocation, arm64_big_sur: "d459f51bbcc998869edf1dc7da0641556fbc02a071591c0515791e3809e5fa38"
-    sha256 cellar: :any_skip_relocation, big_sur:       "8480350da1e7c6f712e40dc2f52688386e93fb2cb0aae9b0dcf539f5e2648433"
-    sha256 cellar: :any_skip_relocation, arm64_linux:   "ef93d6126014563a4a90117a658033e6238235764edd6cc85cc18697a4d13d8c"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "78099ea55ca1e60c0cc9955c71256c438d08fa9b40bc5a3ec1cbe0e9e991a306"
+    root_url "https://github.com/openehr-rust/homebrew-tap/releases/download/openehr-0.21.0"
+    sha256 cellar: :any_skip_relocation, arm64_big_sur: "3431c997bb33530843fb9ff340c58e977067641d8d92d412f879c30d8ff63af5"
+    sha256 cellar: :any_skip_relocation, big_sur:       "9b5be76b8b76969554d734bb1427e69dd859b6f7fd545a1fef7f8976cf27c765"
+    sha256 cellar: :any_skip_relocation, arm64_linux:   "44054216eff82ed4b3f4d1a38bf3ac474c45db105e0ff0948bc84bfff15535a8"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "916195433d775a69060d84b01f97e5b9ef9f7852463c1a78229b3d9516704e7e"
   end
   on_macos do
     on_arm do
-      url "https://github.com/openehr-rust/openehr-rust/releases/download/v0.20.1/openehr-0.20.1-aarch64-apple-darwin.tar.gz"
-      sha256 "cb4e7591ee182a647a9a4142d4fe6a3af70ca16b31779f08d6424485e2898962"
+      url "https://github.com/openehr-rust/openehr-rust/releases/download/v0.21.0/openehr-0.21.0-aarch64-apple-darwin.tar.gz"
+      sha256 "4b483e874a2c58f3fe5351c3690ede8c1f0e122bc5eada968dcaaed934b29ac7"
     end
     on_intel do
-      url "https://github.com/openehr-rust/openehr-rust/releases/download/v0.20.1/openehr-0.20.1-x86_64-apple-darwin.tar.gz"
-      sha256 "5d3f7110eff564669018aed517f32cedfa48ab24ac94e395fe5d7fe7969c8737"
+      url "https://github.com/openehr-rust/openehr-rust/releases/download/v0.21.0/openehr-0.21.0-x86_64-apple-darwin.tar.gz"
+      sha256 "36f57b9c9a1272a5d7100a6a512b28990a3c3eec99c735f6bb4e0b1be9533f0e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/openehr-rust/openehr-rust/releases/download/v0.20.1/openehr-0.20.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "b65a4be24608f6a824eee6e05dccc8c2004f34a751b08d6fabcc146b155992f0"
+      url "https://github.com/openehr-rust/openehr-rust/releases/download/v0.21.0/openehr-0.21.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "2c0660f9ea170c03ca5656f5b2937a820037ef61930aaf08ff8e653708ad0992"
     end
     on_intel do
-      url "https://github.com/openehr-rust/openehr-rust/releases/download/v0.20.1/openehr-0.20.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "f943fef9e989538057179be409d4f18aaf5f39771cbbd6bd3bdc520b424a2640"
+      url "https://github.com/openehr-rust/openehr-rust/releases/download/v0.21.0/openehr-0.21.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "6037a07a12b3d33e09baaa7104d5d303252ea2beb7e1ec2cb4da5d025850ff29"
     end
   end
 
